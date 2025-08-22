@@ -1,0 +1,7 @@
+project:
+  title: "project"
+format:
+  typst:
+    keep-typ: true
+
+

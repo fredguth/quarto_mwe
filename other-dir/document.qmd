@@ -1,0 +1,2 @@
+# My document
+should use _quarto.yml from `../project``
