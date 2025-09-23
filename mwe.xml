@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+<front>
+  <article-meta>
+    <contrib-group>
+      <name>
+        <surname>Doe</surname>
+        <given-names>John</given-names>
+      </name>
+      <xref ref-type="aff" rid="aff1">a</xref>
+      <name>
+        <surname>Smith</surname>
+        <given-names>Jane</given-names>
+      </name>
+      <xref ref-type="aff" rid="aff1">a</xref>
+      <name>
+        <surname>Fulano</surname>
+        <given-names/>
+      </name>
+      <xref ref-type="aff" rid="aff3">b</xref>
+      <name>
+        <surname>Sicrano</surname>
+        <given-names/>
+      </name>
+      <xref ref-type="aff" rid="aff3">b</xref>
+      <name>
+        <surname>Beltrano</surname>
+        <given-names/>
+      </name>
+      <xref ref-type="aff" rid="aff5">c</xref>
+    </contrib-group>
+    <aff id="aff1">
+      <institution content-type="orgname"/>
+      <!-- part of affiliation schema -->
+      <city>City of Example</city>
+      <!-- not part of affiliation schema -->
+    </aff>
+    <aff id="aff3">
+      <institution content-type="orgname">University of Foo</institution>
+      <institution content-type="orgdiv1">Department of Foo</institution>
+      <!-- part of affiliation schema -->
+      <city>City of Example</city>
+      <!-- not part of affiliation schema -->
+    </aff>
+    <aff id="aff5">
+      <institution content-type="orgname">University of Bar</institution>
+      <institution content-type="orgdiv1">Department of Bar</institution>
+      <!-- part of affiliation schema -->
+      <city>City of Example</city>
+      <!-- not part of affiliation schema -->
+    </aff>
+  </article-meta>
+</front>

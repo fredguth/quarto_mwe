@@ -33,4 +33,11 @@ author:
         department: Department of Foo       # ← right key
         city: City of Example               # ← in affiliation schema
         email: sicrano@example.com          # ← not in affiliation schema
+  - name: Beltrano
+    affiliations:
+      - id: aff5                            # ← not aff3
+        name: University of Bar             # ← right key
+        department: Department of Bar       # ← right key
+        city: City of Example               # ← in affiliation schema
+        email: beltrano@example.com          # ← not in affiliation schema
 ---
