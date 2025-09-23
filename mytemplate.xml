@@ -20,6 +20,7 @@ $endfor$
 $endif$
 $for(affiliations)$
 <aff id="$it.id$">
+<label>$it.letter$</label>
 <institution content-type="orgname">${it.name}</institution>
 $if(it.department)$
 <institution content-type="orgdiv1">${it.department}</institution>
