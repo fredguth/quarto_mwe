@@ -1,0 +1,36 @@
+<front>
+<article-meta>
+$if(authors)$
+<contrib-group>
+$for(by-author)$
+<name>
+<surname>${it.name.family}</surname>
+<given-names>${it.name.given}</given-names>
+</name>
+$if(it.orcid)$
+<contrib-id contrib-id-type="orcid">$it.orcid$</contrib-id>
+$endif$
+
+$for(it.affiliations)$
+<xref ref-type="aff" rid="$it.id$">$it.letter$</xref>
+$endfor$
+
+$endfor$
+</contrib-group>
+$endif$
+$for(affiliations)$
+<aff id="$it.id$">
+<institution content-type="orgname">${it.name}</institution>
+$if(it.department)$
+<institution content-type="orgdiv1">${it.department}</institution>
+$endif$
+<!-- part of affiliation schema -->
+$if(it.city)$<city>$it.city$</city>$endif$
+<!-- not part of affiliation schema -->
+$if(it.email)$<email>$it.email$</email>$endif$
+</aff>
+$endfor$
+
+</article-meta>
+
+</front>

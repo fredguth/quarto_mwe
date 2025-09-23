@@ -1,0 +1,25 @@
+---
+title: "MWE"
+output-dir: _output
+format:
+    jats:
+        template: mytemplate.xml
+author:
+  - name: John Doe
+
+    affiliations:
+      - id: ue1
+        orgname: University of Example      # ← wrong key
+        orgdiv1: Department of Example      # ← wrong key
+        city: City
+        country: Country
+        email: john.doe@example.com         # ← not in affiliation schema
+  - name: Jane Smith
+    affiliations:
+      - id: ue2
+        orgname: University of Whatever     # ← wrong key
+        orgdiv1: Department of Whatever     # ← wrong key
+        city: City
+        country: Country
+        email: jane.smith@example.com       # ← not in affiliation schema
+---
