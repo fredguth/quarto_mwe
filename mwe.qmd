@@ -1,25 +1,36 @@
 ---
-title: "MWE"
-output-dir: _output
+title: "MWE JATS merging"
+
 format:
     jats:
         template: mytemplate.xml
 author:
   - name: John Doe
-
     affiliations:
-      - id: ue1
+      - id: aff1
         orgname: University of Example      # ← wrong key
         orgdiv1: Department of Example      # ← wrong key
-        city: City
-        country: Country
+        city: City of Example               # ← in affiliation schema
         email: john.doe@example.com         # ← not in affiliation schema
   - name: Jane Smith
     affiliations:
-      - id: ue2
+      - id: aff2                            # ← not aff1
         orgname: University of Whatever     # ← wrong key
         orgdiv1: Department of Whatever     # ← wrong key
-        city: City
-        country: Country
+        city: City of Example               # ← in affiliation schema
         email: jane.smith@example.com       # ← not in affiliation schema
+  - name: Fulano
+    affiliations:
+      - id: aff3
+        name: University of Foo             # ← right key
+        department: Department of Foo       # ← right key
+        city: City of Example               # ← in affiliation schema
+        email: fulano@example.com           # ← not in affiliation schema
+  - name: Sicrano
+    affiliations:
+      - id: aff4                            # ← not aff3
+        name: University of Foo             # ← right key
+        department: Department of Foo       # ← right key
+        city: City of Example               # ← in affiliation schema
+        email: sicrano@example.com          # ← not in affiliation schema
 ---
